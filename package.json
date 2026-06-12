@@ -1,0 +1,24 @@
+{
+  "name": "ai-venture-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Full-stack AI venture planning studio with multi-agent workflows.",
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "lint": "npm run lint --workspace client",
+    "install:all": "npm install"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
